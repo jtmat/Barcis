@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow a month of income, bills and savings in the Barcis budget spreadsheet.">
+  <title>Budget Example | Barcis.com</title>
+  <link rel="icon" href="/images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/money/articles.css">
+</head>
+<body id="top">
+<div class="site-frame">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="/" aria-label="Barcis.com home"><img class="brand-logo" src="/images/barcis-logo-header.png" alt=""><span>Barcis.com</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/">Home</a><a href="/money/" aria-current="location">Money</a><a href="/health/">Health</a><a href="/travel/">Travel</a><a href="/technology/">Technology</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-ground article-ground money-ground">
+      <article class="article-panel money-article budget">
+        <a class="back-link" href="/money/">← Back to Money</a>
+        <header class="article-header"><h1>Budget Example</h1></header>
+        <div class="reading">
+<p>We are going to put together a budget for someone who works two jobs and wants to buy a $500 computer. Can she afford it?</p>
+<p>If you want to follow along, download the <a href="/money/Barcis-Financial-Template.xlsx" download>blank budget spreadsheet</a> and save a copy for this example.</p>
+<p>Want to play with the numbers first? Download the <a href="/money/Barcis-Financial-Sample.xlsx" download>sample budget spreadsheet</a>. I filled in all 12 months for you. As we go through January, you can see where I put everything.</p>
+<p>Open <strong>Budget Input</strong> in Excel and let us get started.</p>
+<section id="january"><h2>How much does she bring home?</h2>
+<p>Let us assume she brings home $2,125 a month from her regular job. She has a second job that pays her another $250. Put the names of her two jobs in T3 and T4. I am going to use January, so all of my income and credit card figures go in column E.</p>
+<ol><li>Put $2,125 in E39 and $250 in E40. Look at E45. You should have $2,375.</li>
+<li>She pays her credit card bill in full each month. Change Card 1 in B3 to whatever you call the card and put her $500 payment in E16.</li>
+<li>Go down to the Cash Expense Input Log. Pick Jan in B74 and Housing in C74. Put $1,000 in D74 for rent.</li>
+<li>On the next line, pick Jan in B75 and Cash in C75. Put $200 in D75. She spent that much in cash during the month.</li></ol>
+<p>Go back up to rows 27 and 28. There is her rent and the $200 she spent in cash. If you put the $500 credit card payment in the log as well, you just counted her credit card bill twice!</p>
+<div class="scroll"><table class="total" aria-label="January budget"><thead><tr><th scope="col">January</th><th scope="col">Cell</th><th scope="col">Amount</th></tr></thead><tbody>
+<tr><th scope="row">Take-home pay</th><td>E45</td><td>$2,375</td></tr>
+<tr><th scope="row">Total expenses</th><td>E35</td><td>$1,700</td></tr>
+<tr><th scope="row">Cash flow</th><td>E48</td><td>$675</td></tr>
+</tbody></table></div></section>
+<section id="computer"><h2>Can she buy the computer?</h2>
+<p>She has $675 left and the computer costs $500. Easy enough. What happens if she buys it today? She has $175 left.</p>
+<p>Now let us assume she wants to put $475 away each month. Can she still buy the computer today and put away the $475? She is $300 short!</p>
+<p>She could put the $475 into savings and still have $200 left. If she sets aside $100 of that $200 each month, she can pay cash for the computer in five months. What she does with the other $100 is up to her.</p>
+<p>Look at E48 again. Why does it still say $675? We talked about what to do with the money. We have yet to move a dime of it.</p></section>
+<section id="savings"><h2>How much do I put in Savings Input?</h2>
+<p>At the end of December, she had $3,000 in savings and $5,100 in her retirement plan at work. On <strong>Savings Input</strong>, put $3,000 in C9 and $5,100 in C6. Check C16. She started the year with $8,100.</p>
+<p>She deposits the $475 in savings and keeps her computer money in checking. How much goes in D9 for January? <strong>$3,475.</strong> You put in the balance. If her retirement account stayed the same, put $5,100 in D6. You should have $8,575 in D16.</p>
+<p>Did she earn $475 in interest? No, she put it there! Remember that when you look at the change in your account balances.</p></section>
+<section id="may"><h2>Did she buy the computer?</h2>
+<p>She did. Look at May on <strong>Budget Input</strong> in the sample. There is the $500 in I30. Now look at I48. She only had $200 left. How did she put $475 into savings?</p>
+<p>Remember the $100 a month she kept in checking? She already had $400 set aside by the end of April. She added another $100 in May and paid cash for the computer.</p>
+<p>Go back to <strong>Savings Input</strong>. She had $4,900 in April (G9) and $5,375 in May (H9). There is the $475!</p></section>
+<section id="withdrawals"><h2>What if I start taking money out?</h2>
+<p>Open <strong>Savings Model</strong>. Enter a starting age in C4 and select Custom in K22. Now you can play with the numbers without changing any of your savings figures.</p>
+<p>Try $10,000 in O27 and 5% in N27. If I want to take out $100 a month, I put <strong>$1,200</strong> in K25. Check K28. It should show $100. Put 0% in K27 to keep the withdrawal the same each year.</p>
+<p>At the end of the first year, G4 should show $9,300. Change the earnings rate in N27 to 0%. Now you have $8,800.</p></section>
+<section id="taxes"><h2>Do you pay estimated taxes?</h2>
+<p>If you do, try this on <strong>Tax Input</strong>. Put $800 in I9 for the annual estimate and $150 in I12 for the first payment. K12 shows $50 left. Put $250 in I13 for the second payment. You have paid $400, so you are caught up with your estimate. Excel divides the estimate you supply into four equal parts.</p>
+<p>One more thing. Let us say you received $100 in dividends in January and $40 of that was qualified. Select Jan on two lines. Choose Dividend 1 for $60 and Qualified 1 for $40. With no other income entered, <strong>Tax Calculations</strong> shows $100 in D4, $40 in E4 and $100 in G4. You only received $100!</p></section>
+<section id="your-turn"><h2>Your turn</h2><p>Get your pay stubs, bills and bank statements. Open your <a href="/money/Barcis-Financial-Template.xlsx" download>blank copy of the spreadsheet</a> and put in your figures for one month. How much do you have left?</p></section>
+        </div>
+        <a class="top-link" href="#top">Back to top ↑</a>
+        <nav class="series-nav" aria-label="More in Money"><a href="/money/budget-thoughts/">← Budget Recommendations</a><a href="/money/">More in Money →</a></nav>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <div class="copyright">© 2026 Barcis.com. All rights reserved.</div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

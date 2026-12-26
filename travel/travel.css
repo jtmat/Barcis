@@ -1,0 +1,41 @@
+.main-nav a[aria-current]{color:#e6bd80}
+.travel-index .link-list,.travel-index .link-row > span:first-child{min-width:0;overflow-wrap:anywhere}
+.travel-article .article-header h1{font-size:clamp(1.95rem,6vw,2.95rem);text-wrap:balance}
+.travel-article .article-header{border:0}
+.travel-article .back-link{font-size:.8rem}
+.travel-article .article-links{display:flex;justify-content:space-between;gap:1rem;font-size:1rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--forest);font-weight:bold}
+.travel-article{font:1.125rem/1.6 Arial,Helvetica,sans-serif;color:#203932}
+.travel-article p{margin:0 0 .85em}
+.travel-article p:last-child{margin-bottom:0}
+.travel-article .intro p:last-child{font:bold 1.24em/1.35 Georgia,serif;color:var(--forest)}
+.travel-article details{font-size:1rem;margin:.6rem 0}
+.travel-article summary{color:#854228;font-weight:bold;cursor:pointer;padding:.65rem 0}
+.travel-article details nav{columns:2;column-gap:1.6rem;padding-bottom:.75rem}
+.travel-article details nav a{display:block;break-inside:avoid;padding:.3rem 0}
+.travel-article a:hover,.travel-article summary:hover{text-decoration:underline;text-underline-offset:3px}
+.travel-article section{padding:1.5em 0;scroll-margin-top:.4rem;border-top:1px solid var(--line)}
+.travel-article section:last-child{padding-bottom:0}
+.travel-article h2{font:bold clamp(1.45rem,4vw,1.9rem)/1.2 Georgia,serif;color:var(--forest);margin:0 0 .65em;text-wrap:pretty}
+.travel-article h2 span{color:#97482e}
+.travel-article p a{color:#854228;text-decoration:underline;text-underline-offset:.16em}
+.travel-article :focus-visible,.travel-index :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+@media(max-width:43rem){
+ .travel-article{font-size:1.0625rem}
+ .travel-article details nav{columns:1}
+ .travel-article details nav a{padding:.5rem 0}
+}
+@media(max-width:32rem){
+ .travel-ground{padding:0}
+ .travel-article{border-inline:none;padding:1.3rem 1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ .site-header,.site-footer,.back-link,.travel-article details,.travel-article .article-links{display:none}
+ body,.page-ground,.article-panel{background:white}
+ .page-ground,.article-panel{padding:0;border:0;box-shadow:none}
+ .travel-article{font-size:11pt}
+ .travel-article h2{font-size:15pt;break-after:avoid}
+ .travel-article section{padding:1em 0}
+ p{orphans:3;widows:3}
+}
