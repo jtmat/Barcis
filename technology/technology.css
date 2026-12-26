@@ -1,0 +1,22 @@
+
+.main-nav a[aria-current]{color:#e6bd80}
+.tech-index .link-list,.tech-index .link-row>span:first-child{min-width:0;overflow-wrap:anywhere}
+.tech-article{color:#203932;font:1.125rem/1.6 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+.tech-article .article-header{padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+.tech-article h1{font-size:clamp(1.85rem,6vw,2.95rem);text-wrap:balance}
+.tech-article details{font-size:1rem;margin:0}
+.tech-article summary{color:#854228;cursor:pointer;font-weight:bold;padding:.85rem 0}
+.tech-article details nav{columns:2;column-gap:2rem;padding-bottom:1rem}
+.tech-article details a{display:block;break-inside:avoid;padding:.33rem 0;line-height:1.4}
+.tech-article a:hover,.tech-article summary:hover{text-decoration:underline;text-underline-offset:3px}
+.tech-article .reading section{border-top:1px solid var(--line);padding:1.2em 0;scroll-margin-top:.5rem}
+.tech-article .reading h2{font:bold clamp(1.35rem,3.6vw,1.73rem)/1.22 Georgia,serif;color:var(--forest);margin:0 0 .4em;display:flex;align-items:baseline;gap:.32em;text-wrap:pretty}
+.tech-article h2 span{color:#97482e}
+.tech-article p{margin:0 0 .62em}
+.tech-article p:last-child{margin-bottom:0}
+.tech-article p a{color:#854228;text-decoration:underline;text-underline-offset:.17em}
+.tech-article .to-top{display:block;width:fit-content;margin:0 0 .9rem auto;font-size:.9rem;color:#854228;font-weight:700}
+.tech-article .article-links{display:flex;justify-content:space-between;gap:.75rem;font-size:1rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--forest);font-weight:bold}
+.tech-article :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:43rem){.tech-article{font-size:1.0625rem}.tech-article details nav{columns:1}.tech-article .reading section{padding:1em 0}}
+@media print{.site-header,.site-footer,.tech-article details,.tech-article .back-link,.tech-article .to-top,.tech-article .article-links{display:none}body,.page-ground,.tech-article{background:white;box-shadow:none;border:0;padding:0}.tech-article{font-size:11pt}.tech-article .reading section{break-inside:avoid;padding:.7em 0}.tech-article .reading h2{font-size:14pt;break-after:avoid}}
