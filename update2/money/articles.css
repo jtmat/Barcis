@@ -1,0 +1,77 @@
+/* Money landing page and article navigation */
+.money-index .link-list, .money-index .link-row > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.main-nav a[aria-current] { color: #e6bd80; }
+.money-article { color: #203932; font: 1.125rem/1.6 Arial, Helvetica, sans-serif; overflow-wrap: break-word; }
+.money-article .article-header { padding-bottom: 1.4rem; }
+.money-article h1 { font-size: clamp(1.48rem, 6.8vw, 2.95rem); text-wrap: balance; }
+.money-article details { font-size: 1rem; }
+.money-article summary { color: #854228; cursor: pointer; font-weight: bold; padding: .85rem 0; }
+.money-article details nav { columns: 2; column-gap: 2rem; padding-bottom: 1rem; }
+.money-article details a { display: block; break-inside: avoid; padding: .33rem 0; line-height: 1.4; }
+.money-article :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.money-article a:hover, .money-article summary:hover { color: #78381e; text-decoration: underline; text-underline-offset: 3px; }
+.reading section { border-top: 1px solid var(--line); padding: 1.8em 0; scroll-margin-top: .4rem; }
+.reading h2, .reading h3 { font: bold clamp(1.45rem, 4vw, 1.9rem)/1.18 Georgia, serif; margin: 0 0 .65em; color: var(--forest); text-wrap: pretty; }
+.reading h2 span, .reading li::marker { color: #97482e; font-weight: bold; }
+.reading h3 { font-size: 1.28em; margin: 1.45em 0 .6em; }
+.reading p, .reading ol, .reading ul { margin: 0 0 .9em; }
+.reading ol, .reading ul { padding-left: 1.6em; }
+.reading li { margin: .4em 0; }
+.reading section > :last-child { margin-bottom: 0; }
+.reading small { display: block; line-height: 1.5; color: #445c52; font-size: .87em; }
+.reading a { color: #854228; text-decoration: underline; text-underline-offset: .16em; }
+.reading .signature { color: var(--forest); font: bold 1.45em/1.25 Georgia, serif; margin-top: 1.1em; }
+.reading .figure { width: 100%; height: auto; margin: 1.1em auto 1.45em; }
+.reading .scroll { margin: 1.2em 0; overflow-x: auto; }
+.reading table { width: 100%; border-collapse: collapse; font-size: .93em; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.reading td, .reading th { padding: .64em .72em; text-align: right; border-bottom: 1px solid #e2ddcf; }
+.reading thead th { background: var(--forest); color: white; vertical-align: bottom; }
+.reading tbody th { font-weight: normal; }
+.reading tbody tr:nth-child(odd) { background: #f4f0e8; }
+.reading .total tbody tr:last-child, .reading .total tbody tr:last-child th { background: #e1ede8; font-weight: bold; }
+.reading :is(th,td):first-child, .reading :is(.t2,.t7) :is(th,td),
+.reading .fund :is(th,td):nth-child(2), .banking .reading :is(th,td) { text-align: left; }
+.reading :is(.t2,.t7,.fund) tbody th, .banking .reading tbody th { font-weight: bold; }
+.reading .t2 th:first-child { width: 31%; }
+.reading .t7 th:first-child { width: 46%; }
+.reading .fund th:first-child { white-space: nowrap; }
+.reading .fund th:last-child { width: 22%; }
+.banking .reading table { table-layout: fixed; margin: 1.15em 0; }
+.banking .reading :is(th,td) { vertical-align: top; }
+.banking .reading thead th:first-child { width: 35%; }
+.banking .reading section:first-child thead th:first-child { width: 43%; }
+.series-nav { border-top: 1px solid var(--line); padding-top: 1.25rem; display: flex; gap: 1rem; justify-content: space-between; font-size: 1rem; }
+.series-nav a { color: var(--forest); font-weight: bold; max-width: 48%; }
+.series-nav a:last-child { text-align: right; }
+.series-nav span { display: block; color: var(--rust); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; }
+.money-article .top-link { display: block; width: fit-content; margin: 0 0 1.2rem auto; font-size: .92rem; color: #854228; }
+@media (max-width: 43rem) {
+  .money-article { font-size: 1.0625rem; }
+  .money-article details nav { columns: 1; }
+  .money-article details a { padding: .52rem 0; }
+  .reading section { padding: 1.4em 0; }
+  .reading table { font-size: .9em; }
+  .reading td, .reading th { padding: .68em .35em; }
+  .reading :is(.t1,.t6,.wide) { font-size: clamp(.8rem, 3.42vw, 1rem); }
+  .reading :is(.t1,.t6,.wide) :is(td,th) { padding-inline: .25em; }
+  .banking .reading :is(table,tbody,tr,td,th) { display: block; width: 100%; }
+  .banking .reading thead { position: absolute; overflow: hidden; clip-path: inset(50%); width: 1px; height: 1px; white-space: nowrap; }
+  .banking .reading tbody th { padding: .8em .85em .1em; border: 0; }
+  .banking .reading tbody td { padding: .2em .85em .85em; }
+  .banking .reading tbody { border-top: 2px solid var(--forest); }
+  .series-nav { flex-direction: column; }
+  .series-nav a { max-width: 100%; }
+}
+@media (max-width: 32rem) {
+  .money-ground { padding: 0; }
+  .money-article { padding: 1.3rem 1rem; border-inline: none; }
+  .money-index .link-row strong { font-size: 1rem; }
+}
+@media print {
+  .site-header, .site-footer, .money-article :is(details,.back-link,.top-link,.series-nav) { display: none; }
+  .money-ground, .money-article { padding: 0; background: white; border: none; box-shadow: none; font-size: 11pt; }
+  .reading :is(h2,h3) { break-after: avoid; }
+  .reading tr, .reading .figure { break-inside: avoid; }
+  .reading .scroll { overflow: visible; }
+  .reading thead th { color: var(--ink); background: white; }
+}
