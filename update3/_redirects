@@ -1,0 +1,8 @@
+/living/my-thoughts-on-technology/ /living/ 301
+/technology/my-thoughts-on-technology/ /living/ 301
+/health /living/ 301
+/health/ /living/ 301
+/health/* /living/:splat 301
+/technology /living/ 301
+/technology/ /living/ 301
+/technology/* /living/:splat 301
