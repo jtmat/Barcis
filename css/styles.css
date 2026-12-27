@@ -613,3 +613,14 @@ a.link-row:hover strong, a.link-row:focus-visible strong {
 .main-nav a[aria-current] { text-decoration: underline; text-underline-offset: .38em; }
 .card-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
 @media(max-width:46rem){.card-grid {grid-template-columns:1fr}}
+
+.site-header .nav-wrap.article-bar {display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:.5rem;min-height:4.6rem;padding:.6rem 0}
+.article-bar .return-link {color:#ffdfaa;display:inline-flex;align-items:center;gap:.4em;min-height:44px;font:700 1rem/1.25 Arial,sans-serif;text-decoration:underline;text-underline-offset:.25em;white-space:nowrap}
+.article-bar .return-link:hover,.article-bar .return-link:focus-visible {color:white}
+.article-bar .return-link:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:32rem){
+.site-header .article-bar .brand{font-size:1.1rem;gap:6px}
+.site-header .article-bar .brand-logo{width:30px;height:30px}
+.article-bar .return-link{font-size:.9rem}
+}
+@media(max-width:20rem){.site-header .nav-wrap.article-bar{flex-wrap:wrap;justify-content:center}}
