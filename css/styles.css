@@ -593,7 +593,6 @@ a.link-row:hover strong, a.link-row:focus-visible strong {
 }
 @media (max-width: 36rem) {
   .card-grid { grid-template-columns: 1fr }
-  .main-nav a:first-child { display: none }
   .main-nav { justify-content: space-evenly; gap: 0 .5rem }
   .main-nav a { font-size: .875rem; letter-spacing: normal; text-transform: none }
 }
